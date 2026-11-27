@@ -16,7 +16,10 @@ const Contact = () => {
           setStatus("sent");
           e.target.reset();
         },
-        () => setStatus("error")
+        (err) => {
+          console.error("EmailJS error:", err?.status, err?.text || err);
+          setStatus("error");
+        }
       );
   };
 
