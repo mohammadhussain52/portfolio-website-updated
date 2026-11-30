@@ -60,7 +60,7 @@ const Hero = () => {
   return (
     <section id="home" className="hero container">
       <p className="hero-greet hero-in" style={{ "--d": "0.9s" }}>
-        <span className="wave">👋</span> Assalam o Alaikum
+        <span className="wave">👋</span> Hello
       </p>
       <h1 className="hero-title hero-in" style={{ "--d": "1s" }}>
         I'm <strong>{profile.name}</strong>

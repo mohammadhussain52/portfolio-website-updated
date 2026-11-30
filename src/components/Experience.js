@@ -17,15 +17,25 @@ const Experience = () => {
 
       <div className="tabs" data-reveal>
         {tabs.map((t) => (
-          <button key={t} className={`tab ${tab === t ? "active" : ""}`} onClick={() => setTab(t)}>
+          <button
+            key={t}
+            className={`tab ${tab === t ? "active" : ""}`}
+            onClick={() => setTab(t)}
+            aria-pressed={tab === t}
+          >
             {t}
+            <span className="tab-count">
+              {t === "All" ? experience.length : experience.filter((e) => e.tag === t).length}
+            </span>
           </button>
         ))}
       </div>
 
-      <div className="exp-grid">
-        {items.map((e) => (
-          <article className="card exp-card" key={e.company} data-reveal>
+      {/* The grid stays mounted for the scroll reveal; cards re-animate on every tab change. */}
+      <div data-reveal>
+      <div className="exp-grid" key={tab}>
+        {items.map((e, i) => (
+          <article className="card exp-card exp-anim" key={e.company} style={{ "--i": i }}>
             <div className="exp-logo">{e.company.charAt(0)}</div>
             <h3 className="exp-role">{e.role}</h3>
             <div className="exp-meta">
@@ -37,6 +47,7 @@ const Experience = () => {
             <span className="pill-tag">{e.tag}</span>
           </article>
         ))}
+      </div>
       </div>
 
       <div className="section-head edu-head" data-reveal>

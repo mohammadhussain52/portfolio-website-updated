@@ -614,6 +614,28 @@ textarea {
   background: var(--gray);
 }
 
+.exp-anim {
+  animation: projIn 0.5s var(--ease) calc(var(--i) * 0.06s) both;
+}
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.tab-count {
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 12px;
+  display: inline-grid;
+  place-items: center;
+  background: rgba(13, 15, 23, 0.08);
+}
+.tab.active .tab-count {
+  background: rgba(255, 255, 255, 0.2);
+}
+
 /* Education */
 .edu-head {
   margin-top: 110px;
