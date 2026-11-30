@@ -1,9 +1,14 @@
 import React, { useEffect, useRef, useState } from "react";
-import { FaWordpress, FaShopify, FaReact, FaWhatsapp } from "react-icons/fa";
+import { FaWordpress, FaShopify, FaReact, FaWhatsapp, FaPhp, FaShoppingBag, FaJs } from "react-icons/fa";
 import { FiMonitor } from "react-icons/fi";
 import { profile } from "../data";
 
-const roleIcons = [FaWordpress, FaShopify, FaReact];
+// Icons shown either side of each role, in the same order as profile.roles.
+const roleIcons = [
+  [FaWordpress, FaPhp], // WordPress Developer
+  [FaShopify, FaShoppingBag], // Shopify Developer
+  [FaReact, FaJs], // Front-end Developer
+];
 
 // A pair of eyes whose pupils follow the cursor.
 const Eyes = () => {
@@ -54,8 +59,7 @@ const Hero = () => {
     return () => clearInterval(t);
   }, []);
 
-  const Prev = roleIcons[(i + roleIcons.length - 1) % roleIcons.length];
-  const Next = roleIcons[(i + 1) % roleIcons.length];
+  const [Prev, Next] = roleIcons[i];
 
   return (
     <section id="home" className="hero container">
