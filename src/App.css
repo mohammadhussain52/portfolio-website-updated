@@ -1079,7 +1079,7 @@ textarea {
 }
 .float-chat {
   bottom: 24px;
-  background: var(--ink);
+  background: #25D366;
   color: #fff;
   font-size: 24px;
 }

@@ -20,6 +20,7 @@ import SF from "./assets/SF.png";
 import CN from "./assets/CN.png";
 import GCE from "./assets/gce.png";
 import IK from "./assets/ikleenforu.png";
+import SS from "./assets/SS.png";
 
 import wordpress from "./assets/wordpress.webp";
 import shopify from "./assets/shopify.png";
@@ -123,6 +124,8 @@ export const projects = [
   { img: CN, name: "Coders Nest", link: "https://codersnest.co", key: "wordpress" },
   { img: GCE, name: "GCEL Group", link: "https://gcelgroup.com/", key: "wordpress" },
   { img: IK, name: "iKleen4U", link: "https://ikleen4u.com/", key: "wordpress" },
+  { img: SS, name: "Full Time Security Service", link: "https://fulltimesecurityofficerservices.com/", key: "wordpress" },
+
 ];
 
 export const tools = [
